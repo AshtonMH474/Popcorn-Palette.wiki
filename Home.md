@@ -1,4 +1,4 @@
 Welcome to the Popcorn-Palette wiki!
 
-# Database Schema
+# [Database Schema]
 Schema of the PostgresQL database
