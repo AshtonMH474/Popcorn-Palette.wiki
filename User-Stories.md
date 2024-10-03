@@ -1,3 +1,13 @@
+## Users
+* C: As a new user, I'd like to be able to sign up for an account.
+* R: As a current user, I want to be able to return to my account so that I can pick up where I left off.
+* U: As a current user, I want to be able to log out, updating my status to logged out.
+
+## Followees
+* C: As a new user, I'd like to be able to follow another user.
+* R: As a current user, I want to be able to see the users I follow and see some of there information.
+* D: As a current user, I want to be able to unfollow other users accounts
+
 ## Movies
 * C: As a current user, I want to be able to create a custom movie that I worked on.
 * R: As a current user, I want to be able to see the custom movies that have been added .
