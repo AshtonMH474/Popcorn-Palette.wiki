@@ -1,0 +1,24 @@
+## Movies
+* C: As a current user, I want to be able to create a custom movie that I worked on.
+* R: As a current user, I want to be able to see the custom movies that have been added .
+* U: As a current user, I want to be able to update my movies in my watchlist as watched or not watched.
+* D: As a current user, I want to be able to remove movies from my watchlist.
+
+## Watchlist
+* C: As a current user, I want to be able to add movies to my watchlist.
+* R: As a current user, I want to be able to see the movies that have been added .
+* U: As a current user, I want to be able to change my movies in my watchlist as watched or not watched.
+* D: As a current user, I want to be able to remove movies from my watchlist.
+
+## Lists 
+* C: As a current user, I want to be able to create a list.
+* R: As a current user, I want to be able to see the list I have created.
+* U: As a current user, I want to be able to change the title or description of one of my list.
+* D: As a current user, I want to be able to delete one of my list.
+
+
+## Reviews
+* C: As a current user, I want to be able to create a review for a movie.
+* R: As a current user, I want to be able to see the review I have created.
+* U: As a current user, I want to be able to change the review or rating.
+* D: As a current user, I want to be able to delete one of my reviews
