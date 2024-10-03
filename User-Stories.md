@@ -21,6 +21,10 @@
 * U: As a current user, I want to be able to change the title or description of one of my list.
 * D: As a current user, I want to be able to delete one of my list.
 
+## Movies In Lists
+* C: As a current user, I want to be able to add movies to a list.
+* R: As a current user, I want to be able to see the movies I have added in my list.
+* D: As a current user, I want to be able to delete movies from one of my list.
 
 ## Reviews
 * C: As a current user, I want to be able to create a review for a movie.
