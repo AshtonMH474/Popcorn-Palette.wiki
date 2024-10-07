@@ -1,3 +1,5 @@
 
-![Popcorn Palette (1)](https://github.com/user-attachments/assets/20efe8cb-98d5-4c45-a121-8ea686c7533d)
+![Popcorn Palette](https://github.com/user-attachments/assets/5d5f5d8b-f3df-4f7d-99af-03490ce97b8c)
+
+
 
