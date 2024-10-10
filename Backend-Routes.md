@@ -95,7 +95,7 @@
 ### Get All Movies In Watchlist
 
 * Method: GET
-* URL: /api/watchlist
+* URL: /api/watchlist/current
 * Gets all movies.
 
 ### Add a Movie to Watchlist
