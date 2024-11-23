@@ -52,23 +52,18 @@
 * URL: /api/movies
 * Gets all movies.
 
-### Create a Movie
+###  Gets specific movie details
+
+* Method:GET
+* URL: /api/movies/:movie_id
+* Gets specific movie details.
+
+### Adds a movie from API fetch
 
 * Method: POST
 * URL: /api/movies
-* Creates a movie for the user.
+* Post a movie and adds it.
 
-### Updates a Current User's Custom Movie
-
-* Method: PUT
-* URL: /api/movies/:movieId
-* Updates a movie for the user.
-
-### Deletes a Current User's Custom Movie
-
-* Method: DELETE
-* URL: /api/movies/:movieId
-* Deletes a movie for the user.
 
 ## Favorites
 ### Get Favorite Movies
@@ -117,47 +112,54 @@
 * Deletes a movie for the user.
 
 
-## Lists
-### Get All Lists For Current User
+##Collections
+### Get All Collections For Current User
 
 * Method: GET
-* URL: /api/lists
-* Gets all lists.
+* URL: /api/collections
+* Gets all collections.
 
-### Create A List
+### Get All Collections For Current User
+
+* Method: GET
+* URL: /api/collections/search
+* Get all collections by that query.
+
+### Get Specific Collection Details For Current User
+
+* Method: GET
+* URL: /api/collections/:collection_id
+* Gets Specific Collection Details.
+
+### Create A Collection
 
 * Method: POST
-* URL: /api/lists
-* Creates a list for the user.
+* URL: /api/collection
+* Creates a collection for the user.
 
-### Updates a Current User's List
+### Updates a Current User's Collection
 
 * Method: PUT
-* URL: /api/list/:listId
-* Updates a Current User's List
+* URL: /api/collection/:collection_id
+* Updates a Current User's Collection
 
-### Deletes a List
+### Deletes a Collection
 
 * Method: DELETE
-* URL: /api/list/:listId
-* Deletes a List for the user.
+* URL: /api/collection/:collection_id
+* Deletes a Collection for the user.
 
-## Movies In A User's List
+## Movies In A User's Collection
 
-### Get All Movies to A List
+### Add a movie to A Collection
 * Method: POST
-* URL: /api/list/:listId/movies
+* URL: /api/collection/:collection_id
 * Gets All Movies that are part of a List for the user.
 
-### Add Movie to A List
-* Method: POST
-* URL: /api/list/:listId/movies
-* Add a Movie to a List for the user.
-
-### Remove a Movie from a List
-* Method: POST
-* URL: /api/list/:listId/movies/:movieId
-* Remove a Movie from a List for the user.
+### Remove a Movie from a Collection
+* Method: DELETE
+* URL: /api/collection/:collection_id/movies/:movieId
+* Remove a Movie from a Collection for the user.
 
 
 ## Reviews
@@ -184,6 +186,39 @@
 * Method: DELETE
 * URL: /api/reviews/:reviewId
 * Deletes a Review for the user.
+
+## Customs
+### Get All Current Users Movies
+
+* Method: GET
+* URL: /api/customs
+* Gets all customs.
+
+### Create a Custom
+
+* Method: POST
+* URL: /api/customs
+* Creates a custom for the user.
+
+### Updates a Current User's Review
+
+* Method: PUT
+* URL: /api/custom/:custom_id
+* Updates a Custom for the user.
+
+### Deletes a Current User's Custom
+
+* Method: DELETE
+* URL: /api/custom/:custom_id
+* Deletes a Custom for the user.
+
+
+## Genres
+### Get All Genre's by type when Searched
+
+* Method: GET
+* URL: /api/customs/genres/search
+* Gets all genres by genre type.
 
 
 
